@@ -1,22 +1,24 @@
 {
-  "version": "1.4.0",
-  "description": "A Rust-powered runtime and dependency orchestrator for developers and AI agents.",
-  "homepage": "https://github.com/Voidwalker-AT/ULVO",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/Voidwalker-AT/ULVO/releases/download/v1.4.0/ULVO-v1.4.0-windows-x64-portable.zip",
-      "hash": "3a8f65b12722d27b6b86b008b97331f96d896e29b818a03322a9e342b38de9e7"
-    }
-  },
-  "bin": [
-    "ulvo.exe",
-    "ulvo-agent.exe"
-  ],
-  "shortcuts": [
-    [
-      "ulvo-desktop.exe",
-      "ULVO Desktop"
-    ]
-  ]
+    "version": "1.5.1",
+    "description": "A Rust-powered runtime and dependency orchestrator for developers and AI agents.",
+    "homepage": "https://github.com/Voidwalker-AT/ULVO",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Voidwalker-AT/ULVO/releases/download/v1.4.0/ULVO-v1.4.0-windows-x64-portable.zip",
+            "hash": "3a8f65b12722d27b6b86b008b97331f96d896e29b818a03322a9e342b38de9e7"
+        }
+    },
+    "bin": [
+        "ulvo.exe",
+        "ulvo-agent.exe"
+    ],
+    "shortcuts": [
+        [
+            "ulvo-desktop.exe",
+            "ULVO Desktop"
+        ]
+    ],
+    "url": "https://github.com/Voidwalker-AT/ULVO/releases/download/v1.5.1/ULVO-v1.5.1-windows-x64-portable.zip",
+    "hash": "ce8bc582e673966a26d7d3e45ece0ee525d396e5efea9034c6acf292fe9b07b2"
 }

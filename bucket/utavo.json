@@ -1,24 +1,24 @@
 {
-  "version": "1.1.4",
-  "description": "Independent software understanding, modular testing and qualification workbench with optional ULVO integration",
-  "homepage": "https://github.com/Voidwalker-AT/UTAVO",
-  "license": "MIT",
-  "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v1.1.4/UTAVO-v1.1.4-windows-x64-portable.zip",
-  "hash": "724c461a13519a67b6be8e5dcb5565e3ba0d81046f4341bed3d75c0113e61d73",
-  "bin": "utavo.cmd",
-  "shortcuts": [
-    [
-      "utavo-desktop.exe",
-      "UTAVO Qualification Workbench"
-    ]
-  ],
-  "suggest": {
-    "ULVO (optional accelerated runtime provider)": "ulvo"
-  },
-  "checkver": {
-    "github": "https://github.com/Voidwalker-AT/UTAVO"
-  },
-  "autoupdate": {
-    "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v$version/UTAVO-v$version-windows-x64-portable.zip"
-  }
+    "version": "1.2.0",
+    "description": "Independent software understanding, modular testing and qualification workbench with optional ULVO integration",
+    "homepage": "https://github.com/Voidwalker-AT/UTAVO",
+    "license": "MIT",
+    "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v1.2.0/UTAVO-v1.2.0-windows-x64-portable.zip",
+    "hash": "e101b8bbb98c48dd081495e372aacff9a4933bf52decc1f2dcf62723c1b4c27a",
+    "bin": "utavo.cmd",
+    "shortcuts": [
+        [
+            "utavo-desktop.exe",
+            "UTAVO Qualification Workbench"
+        ]
+    ],
+    "suggest": {
+        "ULVO (optional accelerated runtime provider)": "ulvo"
+    },
+    "checkver": {
+        "github": "https://github.com/Voidwalker-AT/UTAVO"
+    },
+    "autoupdate": {
+        "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v$version/UTAVO-v$version-windows-x64-portable.zip"
+    }
 }
