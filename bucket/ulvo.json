@@ -1,12 +1,12 @@
 {
-    "version": "1.5.2",
+    "version": "1.5.3",
     "description": "A Rust-powered runtime and dependency orchestrator for developers and AI agents.",
     "homepage": "https://github.com/Voidwalker-AT/ULVO",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Voidwalker-AT/ULVO/releases/download/v1.5.2/ULVO-v1.5.2-windows-x64-portable.zip",
-            "hash": "70602f9b0008174020bb41a97a33b7d020a0b6e863e3e8efb740ca9902ded486"
+            "url": "https://github.com/Voidwalker-AT/ULVO/releases/download/v1.5.3/ULVO-v1.5.3-windows-x64-portable.zip",
+            "hash": "a549468ca1c8cf537de96e0d01c7697eeada2f643a2f6c1399250914390c0e55"
         }
     },
     "bin": [
