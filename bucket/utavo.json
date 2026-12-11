@@ -1,21 +1,18 @@
 {
-  "version": "1.0.0",
-  "description": "A universal software testing and verification workbench for humans and AI agents.",
-  "homepage": "https://github.com/Voidwalker-AT/UTAVO",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v1.0.0/UTAVO-v1.0.0-windows-x64-portable.zip",
-      "hash": "2dc2317b182d30e55fc6024d5570fbd8ebdaa5b91ba34b8e4d97447263f9e50e"
+    "version": "1.1.1",
+    "description": "UTAVO (Universal Test and Verification Orchestrator) - standalone software understanding, testing, and qualification workbench with optional ULVO acceleration",
+    "homepage": "https://github.com/Voidwalker-AT/UTAVO",
+    "license": "MIT",
+    "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v1.1.1/UTAVO-v1.1.1-windows-x64-portable.zip",
+    "hash": "c06d1a408ef6f67740841edca19b819dc7831c9abc8138828dacec00c2132d96",
+    "bin": "utavo.cmd",
+    "suggest": {
+        "ULVO (optional accelerated runtime provider)": "ulvo"
+    },
+    "checkver": {
+        "github": "https://github.com/Voidwalker-AT/UTAVO"
+    },
+    "autoupdate": {
+        "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v$version/UTAVO-v$version-windows-x64-portable.zip"
     }
-  },
-  "bin": [
-    "bin\\utavo.cmd"
-  ],
-  "shortcuts": [
-    [
-      "utavo-desktop.exe",
-      "UTAVO Desktop"
-    ]
-  ]
 }
