@@ -1,11 +1,17 @@
 {
-    "version": "1.1.1",
-    "description": "UTAVO (Universal Test and Verification Orchestrator) - standalone software understanding, testing, and qualification workbench with optional ULVO acceleration",
+    "version": "1.1.2",
+    "description": "Independent software understanding, modular testing and qualification workbench with optional ULVO integration",
     "homepage": "https://github.com/Voidwalker-AT/UTAVO",
     "license": "MIT",
-    "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v1.1.1/UTAVO-v1.1.1-windows-x64-portable.zip",
-    "hash": "c06d1a408ef6f67740841edca19b819dc7831c9abc8138828dacec00c2132d96",
+    "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v1.1.2/UTAVO-v1.1.2-windows-x64-portable.zip",
+    "hash": "fa40fd327d31081292ab1d7f9c5f56454a424f08061cca23fcbc0293ed7a52e6",
     "bin": "utavo.cmd",
+    "shortcuts": [
+        [
+            "utavo-desktop.exe",
+            "UTAVO Qualification Workbench"
+        ]
+    ],
     "suggest": {
         "ULVO (optional accelerated runtime provider)": "ulvo"
     },
