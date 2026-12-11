@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "description": "A universal software testing and verification workbench for humans and AI agents.",
+  "homepage": "https://github.com/Voidwalker-AT/UTAVO",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Voidwalker-AT/UTAVO/releases/download/v1.0.0/UTAVO-v1.0.0-windows-x64-portable.zip",
+      "hash": "2dc2317b182d30e55fc6024d5570fbd8ebdaa5b91ba34b8e4d97447263f9e50e"
+    }
+  },
+  "bin": [
+    "bin\\utavo.cmd"
+  ],
+  "shortcuts": [
+    [
+      "utavo-desktop.exe",
+      "UTAVO Desktop"
+    ]
+  ]
+}
