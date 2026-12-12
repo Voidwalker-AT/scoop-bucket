@@ -15,7 +15,7 @@
             ]
         }
     },
-    "post_install": [
+    "pre_install": [
         "$py = $null",
         "$pyCmd = Get-Command python -ErrorAction SilentlyContinue",
         "if ($pyCmd) { $py = $pyCmd.Source }",
@@ -62,3 +62,4 @@
         }
     }
 }
+
