@@ -1,22 +1,22 @@
 {
-    "version": "1.6.2",
-    "description": "A Rust-powered runtime and dependency orchestrator for developers and AI agents.",
-    "homepage": "https://github.com/Voidwalker-AT/ULVO",
-    "license": "MIT",
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/Voidwalker-AT/ULVO/releases/download/v1.6.2/ULVO-v1.6.2-windows-x64-portable.zip",
-            "hash": "dd2a3ac1f2a457d98225eb1a32cd5e8092fcb022f82e03d9f39d11a8f8cd66ff"
-        }
-    },
-    "bin": [
-        "ulvo.exe",
-        "ulvo-agent.exe"
-    ],
-    "shortcuts": [
-        [
-            "ulvo-desktop.exe",
-            "ULVO Desktop"
-        ]
-    ]
+    "version":  "1.6.3",
+    "description":  "A Rust-powered runtime and dependency orchestrator for developers and AI agents.",
+    "homepage":  "https://github.com/Voidwalker-AT/ULVO",
+    "license":  "MIT",
+    "architecture":  {
+                         "64bit":  {
+                                       "url":  "https://github.com/Voidwalker-AT/ULVO/releases/download/v1.6.3/ULVO-v1.6.3-windows-x64-portable.zip",
+                                       "hash":  "2e98fd84e111fbf50c2d9b254573d5fc9bc327184598f0388d4fe40fb40c2857"
+                                   }
+                     },
+    "bin":  [
+                "ulvo.exe",
+                "ulvo-agent.exe"
+            ],
+    "shortcuts":  [
+                      [
+                          "ulvo-desktop.exe",
+                          "ULVO Desktop"
+                      ]
+                  ]
 }
