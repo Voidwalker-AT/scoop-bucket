@@ -1,12 +1,12 @@
 {
-    "version": "1.6.4",
+    "version": "1.7.0",
     "description": "Local-first runtime vault, execution isolation, session reuse, and plan-bound storage reclamation for developers and AI agents.",
     "homepage": "https://github.com/Voidwalker-AT/ULVO",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Voidwalker-AT/ULVO/releases/download/v1.6.4/ULVO-v1.6.4-windows-x64-portable.zip",
-            "hash": "a58743b57c00d1c8f1302f3cd2766bf3fb4042b38d38e4d862e90d81d77feda2"
+            "url": "https://github.com/Voidwalker-AT/ULVO/releases/download/v1.7.0/ULVO-v1.7.0-windows-x64-portable.zip",
+            "hash": "8237d86cb4d6a442e0d0e61b9e1149e0b6188c4f294daff6f39d533003f291d9"
         }
     },
     "bin": [
